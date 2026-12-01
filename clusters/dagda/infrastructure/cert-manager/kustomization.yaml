@@ -1,7 +1,8 @@
 apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
 resources:
-  - https://github.com/cert-manager/cert-manager/releases/download/v1.21.1/cert-manager.yaml
+  # Vendored from https://github.com/cert-manager/cert-manager/releases/download/v1.21.1/cert-manager.yaml
+  - cert-manager.yaml
   - clusterissuer.yaml
   - secret.yaml
 patches:

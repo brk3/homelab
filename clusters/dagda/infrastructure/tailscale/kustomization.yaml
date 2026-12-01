@@ -2,14 +2,8 @@ apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
 resources:
   - namespace.yaml
-  - https://raw.githubusercontent.com/tailscale/tailscale/v1.104.7/cmd/k8s-operator/deploy/crds/tailscale.com_connectors.yaml
-  - https://raw.githubusercontent.com/tailscale/tailscale/v1.104.7/cmd/k8s-operator/deploy/crds/tailscale.com_dnsconfigs.yaml
-  - https://raw.githubusercontent.com/tailscale/tailscale/v1.104.7/cmd/k8s-operator/deploy/crds/tailscale.com_peerrelays.yaml
-  - https://raw.githubusercontent.com/tailscale/tailscale/v1.104.7/cmd/k8s-operator/deploy/crds/tailscale.com_proxyclasses.yaml
-  - https://raw.githubusercontent.com/tailscale/tailscale/v1.104.7/cmd/k8s-operator/deploy/crds/tailscale.com_proxygrouppolicies.yaml
-  - https://raw.githubusercontent.com/tailscale/tailscale/v1.104.7/cmd/k8s-operator/deploy/crds/tailscale.com_proxygroups.yaml
-  - https://raw.githubusercontent.com/tailscale/tailscale/v1.104.7/cmd/k8s-operator/deploy/crds/tailscale.com_recorders.yaml
-  - https://raw.githubusercontent.com/tailscale/tailscale/v1.104.7/cmd/k8s-operator/deploy/crds/tailscale.com_tailnets.yaml
+  # Vendored from https://github.com/tailscale/tailscale/tree/v1.104.7/cmd/k8s-operator/deploy/crds
+  - crds
   - operator.yaml
   - proxyclass.yaml
   - secret.yaml
