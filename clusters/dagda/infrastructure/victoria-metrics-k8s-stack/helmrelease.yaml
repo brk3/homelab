@@ -82,7 +82,7 @@ spec:
       spec:
         image:
           repository: victoriametrics/vmalert # {"$imagepolicy": "flux-system:vmalert:name"}
-          tag: v1.157.0 # {"$imagepolicy": "flux-system:vmalert:tag"}
+          tag: v1.158.0 # {"$imagepolicy": "flux-system:vmalert:tag"}
         resources:
           requests:
             cpu: 50m
