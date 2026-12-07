@@ -28,7 +28,7 @@ spec:
       spec:
         image:
           repository: victoriametrics/victoria-metrics # {"$imagepolicy": "flux-system:victoria-metrics:name"}
-          tag: v1.157.0 # {"$imagepolicy": "flux-system:victoria-metrics:tag"}
+          tag: v1.158.0 # {"$imagepolicy": "flux-system:victoria-metrics:tag"}
         retentionPeriod: "3"
         resources:
           requests:
