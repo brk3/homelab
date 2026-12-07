@@ -71,7 +71,7 @@ spec:
       spec:
         image:
           repository: victoriametrics/vmagent # {"$imagepolicy": "flux-system:vmagent:name"}
-          tag: v1.157.0 # {"$imagepolicy": "flux-system:vmagent:tag"}
+          tag: v1.158.0 # {"$imagepolicy": "flux-system:vmagent:tag"}
         resources:
           requests:
             cpu: 150m
